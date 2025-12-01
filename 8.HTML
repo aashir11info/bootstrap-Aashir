@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>jQuery addClass</title>
+    <style>
+        .page-header {
+            color: red;
+            text-transform: uppercase;
+        }
+        .highlight {
+            background: yellow;
+        }
+    </style>
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("button").click(function(){
+                $("h1").addClass("page-header");
+                $("p.hint").addClass("highlight");
+            });
+        });
+    </script>
+</head>
+<body>
+<h1>Good</h1>
+<p>This will work</p>
+<button type="button">click me </button>

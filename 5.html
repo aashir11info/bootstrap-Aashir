@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>jQuery addClass</title>
+    <style>
+        .p {
+            color: red;
+            text-transform: uppercase;
+        }
+        .highlight {
+            background: yellow;
+        }
+    </style>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("p").click(function(){
+                $("this").toggleClass("highlight");
+            });
+        });
+    </script>
+</head>
+<body>
+
+
+<p>The quick brown fox jumps over the lazy dog.</p>
+<p class="highlight">I AM A DUEL.</p>
+<P>AN EXAMPLE</P>
+</body>
+</html>
